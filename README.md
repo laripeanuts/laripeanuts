@@ -11,11 +11,6 @@ Fortaleza, Brazil
 - **Shipped digital document upload**, removing a manual step and unblocking thousands of fully-digital contracts per month.
 - **Taught React** in a 12-week immersive class, from HTTP fundamentals to design systems and E2E testing.
 
-## Currently
-
-- **Frontend/Fullstack engineer** at an engineering consultancy, building large-scale B2B platforms for the energy and oil & gas sector. Next.js, TypeScript, and a Material UI design system shared across teams.
-- **Building [Trocadim](https://github.com/laripeanuts/trocadim)**, AI-first personal finance: describe a transaction in plain language, get structured data back. Spec-first, ADRs, TDD.
-
 ## Tools I reach for
 
 **Core:** React, Next.js, TypeScript
