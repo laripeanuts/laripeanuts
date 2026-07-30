@@ -21,4 +21,4 @@ Fortaleza, Brazil
 
 ## Elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/larissarabelolf/) · [larissarabelo.com](https://www.larissarabelo.com) · [larissarabelolf@gmail.com](mailto:larissarabelolf@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/larissarabelolf/) · [larissarabelolf@gmail.com](mailto:larissarabelolf@gmail.com)
