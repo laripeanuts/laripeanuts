@@ -13,11 +13,11 @@ Fortaleza, Brazil
 
 ## Tools I reach for
 
-**Core:** React, Next.js, TypeScript
+**Core:** React, Next.js, TypeScript, React Native
 **Design systems:** MUI, Storybook, Styled Components
 **Testing:** Vitest, Playwright, React Testing Library
 **Production:** Sentry, Datadog, feature flags
-**Also:** React Native, Node.js, NestJS
+**Backend:** Node.js, NestJS
 
 ## Elsewhere
 
